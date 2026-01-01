@@ -408,11 +408,15 @@ You implement:
 
 Warmup:
 
-$$\text{lr}(t) = \text{max_lr} \cdot \frac{t+1}{\text{warmup_steps}}$$
+$$
+\text{lr}(t) = \text{max_lr} \cdot \frac{t+1}{\text{warmup_steps}}
+$$
 
 Cosine decay:
 
-$$\alpha = \frac{t - \text{warmup_steps}}{\text{max_steps} - \text{warmup_steps}}$$
+$$
+\alpha = \frac{t -  \text{warmup_steps}}{\text{maxsteps} - \text{warmupsteps}}
+$$
 
 $$\text{lr}(t) = \text{min_lr} + \frac{1}{2}(1+\cos(\pi \alpha))(\text{max_lr}-\text{min\_lr})$$
 
