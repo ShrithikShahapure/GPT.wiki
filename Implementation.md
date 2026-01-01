@@ -409,16 +409,16 @@ You implement:
 Warmup:
 
 $$
-\text{lr}(t) = \text{max_lr} \cdot \frac{t+1}{\text{warmup_steps}}
+\text{lr}(t) = \text{max-lr} \cdot \frac{t+1}{\text{warmup-steps}}
 $$
 
 Cosine decay:
 
 $$
-\alpha = \frac{t -  \text{warmup_steps}}{\text{maxsteps} - \text{warmupsteps}}
+\alpha = \frac{t -  \text{warmupsteps}}{\text{maxsteps} - \text{warmupsteps}}
 $$
 
-$$\text{lr}(t) = \text{min_lr} + \frac{1}{2}(1+\cos(\pi \alpha))(\text{max_lr}-\text{min\_lr})$$
+$$\text{lr}(t) = \text{minlr} + \frac{1}{2}(1+\cos(\pi \alpha))(\text{maxlr}-\text{minlr})$$
 
 ```python
 max_lr = 6e-4
