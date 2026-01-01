@@ -91,7 +91,7 @@ Everything lives in one main file: model definition + optimizer config + trainin
 
 `GPTConfig`: holds hyperparameters such as block\_size, vocab\_size, n\_layer, n\_head, n\_embd. Training overrides vocab size to 50304 (a padding-friendly choice) and uses a context length of 1024 tokens. Hugging Face
 
-![](https://cdn.hashnode.com/res/hashnode/image/upload/v1767302021000/38e03ac3-c62c-4fc9-bb8c-d983c7d2c75f.png align="center")
+![ohh](train-model-architecture.png)
 
 ---
 
